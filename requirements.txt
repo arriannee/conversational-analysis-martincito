@@ -1,0 +1,16 @@
+# Dependencias para el análisis conversacional
+# Python >= 3.8 recomendado
+
+# Manipulación de datos
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualización
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Procesamiento de HTML
+beautifulsoup4>=4.12.0
+
+# Procesamiento de lenguaje natural
+nltk>=3.8.0
